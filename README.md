@@ -1,6 +1,6 @@
 # GLM Coding 油猴脚本说明
 
-这个仓库保存的是一个 Tampermonkey 用户脚本 [`script.js`](/Users/wangxiaoguang/IdeaProjects/glm-coding-plan/script.js)，用于在 `bigmodel.cn` 的 GLM Coding 页面辅助完成购买请求捕获、自动重试、定时触发和错误弹窗恢复。
+这个仓库保存的是一个 Tampermonkey 用户脚本 [`script.js`](~/IdeaProjects/glm-coding-plan/script.js)，用于在 `bigmodel.cn` 的 GLM Coding 页面辅助完成购买请求捕获、自动重试、定时触发和错误弹窗恢复。
 
 ## 来源说明
 
